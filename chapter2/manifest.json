@@ -1,0 +1,39 @@
+{
+ "project": "THE BROKEN",
+ "chapter": 2,
+ "title": "The Hallway",
+ "generated": "2026-12-13",
+ "method": "AI TTS (z-ai voices) + ffmpeg post-processing per Table 8 of the voice-over script",
+ "output_format": "MP3 320 kbps, 48 kHz, mono (WHISPER: stereo)",
+ "voice_cast": {
+  "BOD": "xiaochen (male, F0 124 Hz), pitch -1 st",
+  "THE_VOICE": "tongtong (female, F0 258 Hz)",
+  "CAM-01": "chuichui (young female, F0 261 Hz), pitch +1 st",
+  "CAM-02": "douji (female, F0 273 Hz)",
+  "CAM-03": "kazi (female, F0 216 Hz), pitch -1.5 st",
+  "WHISPER": "xiaochen pitched -3 st, double-tracked"
+ },
+ "lines": [
+  {"file": "voice2_bod_01.mp3", "beat": 1, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.75, "duration_s": 3.7, "line_en": "The box is empty. ... I already took them.", "line_vi": "Hộp thuốc rỗng. …tôi đã uống rồi.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -6 dB"},
+  {"file": "voice2_bod_02.mp3", "beat": 1, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 2.57, "line_en": "The door. The door is open.", "line_vi": "Cửa. Cửa đang mở.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_03.mp3", "beat": 2, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 4.92, "line_en": "I should not be back now. So why does it feel like I never left?", "line_vi": "Tôi không nên ở lại đây. Vậy sao cứ cảm giác như tôi chưa từng rời đi?", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_04.mp3", "beat": 3, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.85, "duration_s": 5.59, "line_en": "Same hallway. Same three doors. Same light.", "line_vi": "Vẫn hành lang này. Vẫn ba cánh cửa. Vẫn ánh sáng này.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_05.mp3", "beat": 4, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 5.21, "line_en": "Okay. The pictures changed. Pictures do not change.", "line_vi": "Được rồi. Các tấm ảnh đã đổi. Ảnh không tự đổi.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_06.mp3", "beat": 5, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 6.31, "line_en": "Something just walked past me. In my own house.", "line_vi": "Vừa có thứ gì đó đi ngang qua tôi. Trong chính nhà tôi.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_07.mp3", "beat": 6, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.78, "duration_s": 10.01, "line_en": "Forty one days. May... I am sorry, May.", "line_vi": "Bốn mươi mốt ngày. May… tôi xin lỗi, May.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -6 dB"},
+  {"file": "voice2_bod_08.mp3", "beat": 7, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.85, "duration_s": 5.02, "line_en": "No more pills. No more garden. No more hallway.", "line_vi": "Hết thuốc rồi. Hết vườn rồi. Hết hành lang rồi.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -3 dB"},
+  {"file": "voice2_bod_09.mp3", "beat": 7, "role": "BOD", "voice": "xiaochen", "tts_speed": 0.75, "duration_s": 1.66, "line_en": "Okay. Wake up.", "line_vi": "…Được rồi. Tỉnh dậy đi.", "fx": "pitch -1 st; lowpass 8k; room reverb; compressor; peak -6 dB"},
+  {"file": "voice2_the_01.mp3", "beat": 2, "role": "THE VOICE", "voice": "tongtong", "tts_speed": 0.9, "duration_s": 2.06, "line_en": "Bod? ... Are you there?", "line_vi": "Bod? …Có phải cậu không?", "fx": "band-pass 300-2000 Hz; large reverb 30%; peak -9 dB"},
+  {"file": "voice2_the_02.mp3", "beat": 6, "role": "THE VOICE", "voice": "tongtong", "tts_speed": 0.95, "duration_s": 6.74, "line_en": "Bod, if you can hear me: the door. Go to the door. It is the only one that opens.", "line_vi": "Bod, nếu nghe thấy tớ — cánh cửa. Hãy đến cánh cửa. Chỉ có nó là mở được thôi.", "fx": "band-pass 200-4000 Hz; reverb 20%; peak -3 dB"},
+  {"file": "voice2_the_03.mp3", "beat": 8, "role": "THE VOICE", "voice": "tongtong", "tts_speed": 1.0, "duration_s": 4.56, "line_en": "He is waking up. Nurse. He is waking up!", "line_vi": "Ấy tỉnh rồi. Y tá — ấy tỉnh rồi!", "fx": "none (real world); peak -3 dB"},
+  {"file": "voice2_cam_01.mp3", "beat": 4, "role": "CAM", "voice": "chuichui", "tts_speed": 1.1, "duration_s": 5.16, "line_en": "Bod, look! The garden is so green this year. Take a picture with me!", "line_vi": "Bod, nhìn này! Vườn năm nay xanh quá. Chụp chung với tớ đi!", "fx": "pitch +1 st; 8 kHz lofi; white noise -30 dB; peak -3 dB"},
+  {"file": "voice2_cam_02.mp3", "beat": 5, "role": "CAM", "voice": "douji", "tts_speed": 1.15, "duration_s": 7.63, "line_en": "Bod, slow down. The bridge is flooded. Bod!", "line_vi": "Bod, chậm lại — cây cầu ngập rồi — Bod!", "fx": "8 kHz lofi; white noise -30 dB; static burst cut at end; peak -3 dB"},
+  {"file": "voice2_cam_03.mp3", "beat": 6, "role": "CAM", "voice": "kazi", "tts_speed": 0.9, "duration_s": 10.27, "line_en": "Day forty one. No response. His sister keeps talking to him every night. She thinks he can hear her.", "line_vi": "Ngày thứ bốn mươi mốt. Không phản ứng. Em gái cậu ấy vẫn nói chuyện với cậu ta mỗi tối. Cô ấy tin là cậu ta nghe thấy.", "fx": "pitch -1.5 st; 8 kHz lofi; white noise -30 dB; peak -3 dB"},
+  {"file": "voice2_whisper_01.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 1.2, "line_en": "Not yet.", "line_vi": "chưa đâu", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"},
+  {"file": "voice2_whisper_01b.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.7, "duration_s": 1.56, "line_en": "Not yet.", "line_vi": "chưa đâu", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"},
+  {"file": "voice2_whisper_02.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 2.09, "line_en": "Behind you.", "line_vi": "sau lưng cậu", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"},
+  {"file": "voice2_whisper_02b.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.7, "duration_s": 2.04, "line_en": "Behind you.", "line_vi": "sau lưng cậu", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"},
+  {"file": "voice2_whisper_03.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.8, "duration_s": 0.89, "line_en": "Wake up.", "line_vi": "tỉnh dậy đi", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"},
+  {"file": "voice2_whisper_03b.mp3", "beat": 5, "role": "WHISPER", "voice": "xiaochen", "tts_speed": 0.7, "duration_s": 0.96, "line_en": "Wake up.", "line_vi": "tỉnh dậy đi", "fx": "double track; -3 st; pan 60/60; stereo; peak -9 dB"}
+ ]
+}
